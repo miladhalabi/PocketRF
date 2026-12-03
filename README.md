@@ -16,11 +16,10 @@ Designed to eliminate screen and button dependencies, PocketRF turns any smartph
 
 ## 📸 Screenshots
 
-> _App UI screenshots go in `docs/images/` — see [docs/images/README.md](docs/images/README.md). This is the highest-value remaining documentation task; a project with a GUI and no screenshot loses most visitors in seconds._
-
-| Keys | Scan / copy | Spectrum |
-| :---: | :---: | :---: |
-| _`docs/images/keys.png`_ | _`docs/images/scan.png`_ | _`docs/images/spectrum.png`_ |
+| Keys (home) | Feature menu |
+| :---: | :---: |
+| <img src="docs/images/pocketrf-home-keys.png" width="300" alt="PocketRF home screen with pinned Keys" /> | <img src="docs/images/pocketrf-home-menu.png" width="300" alt="PocketRF feature menu" /> |
+| Pinned quick-access keys and connection status | The full RF feature menu |
 
 ---
 
